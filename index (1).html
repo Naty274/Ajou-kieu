@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJOU KIEU | Web Developer in Kigali, Rwanda</title>
+<meta name="description" content="AJOU KIEU is a web developer in Kigali, Rwanda. I build modern, fast and stunning websites for businesses, brands and individuals.">
+<meta name="keywords" content="web developer, Kigali, Rwanda, website development, UI/UX, responsive design">
+<meta name="author" content="AJOU KIEU">
+<meta property="og:title" content="AJOU KIEU | Web Developer">
+<meta property="og:description" content="Modern, fast and stunning websites for businesses, brands and individuals.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07061a">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- NAVIGATION -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="AJOU KIEU home"><img class="logo" src="assets/logo.png" alt="AK logo" width="72" height="72"><span>AJOU KIEU</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+    <a href="#contact" class="btn glow small">Hire Me</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text reveal">
+    <p class="hello">Hello, I’m 👋</p>
+    <h1>AJOU <span class="grad">KIEU</span></h1>
+    <h2 class="role">Web Developer</h2>
+    <p class="lead">I build modern, fast and stunning websites for businesses, brands and individuals.</p>
+    <div class="actions"><a href="#portfolio" class="btn glow">View My Work</a><a href="#contact" class="btn ghost">Contact Me</a></div>
+    <div class="social" aria-label="Social links">
+      <a href="#" class="fb-link" aria-label="Facebook: Naty Jay">f</a>
+      <a href="#" class="wa-link" data-n="0" aria-label="WhatsApp">W</a>
+      <a href="#contact" aria-label="Email form">@</a>
+    </div>
+  </div>
+  <div class="me"><i class="rg"></i><img src="assets/profile.jpg" alt="Profile photo of AJOU KIEU" width="180" height="180"></div>
+  <div class="hero-visual reveal">
+    <div class="laptop" data-parallax="0.04">
+      <div class="screen">
+        <video id="bgVideo" muted loop playsinline aria-hidden="true"></video>
+        <pre id="code" aria-label="Animated code sample"></pre>
+      </div>
+      <div class="base"></div>
+    </div>
+    <button class="demo" id="demoBtn" aria-label="Watch Demo"><span class="play">▶</span>Watch Demo</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="split">
+  <div class="portrait reveal">
+    <div class="ring"></div><div class="ring r2"></div>
+    <img src="assets/profile.jpg" alt="Portrait of AJOU KIEU in a black suit" width="400" height="500">
+  </div>
+  <div class="reveal">
+    <h2 class="title">About <span class="grad">Me</span></h2>
+    <p>I’m AJOU KIEU, a passionate web developer from Kigali, Rwanda. I turn ideas into clean, fast and good-looking websites that help businesses grow and look professional online.</p>
+    <div class="skills">
+      <div><span>HTML</span><b>90%</b><i style="--w:90%"></i></div>
+      <div><span>CSS</span><b>88%</b><i style="--w:88%"></i></div>
+      <div><span>JavaScript</span><b>82%</b><i style="--w:82%"></i></div>
+    </div>
+    <ul class="ticks"><li>Clean &amp; Modern Design</li><li>Fast Performance</li><li>Responsive Websites</li><li>User-Friendly Experience</li></ul>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2 class="title center reveal">My <span class="grad">Services</span></h2>
+  <div class="grid4">
+    <article class="card reveal"><div class="ico">💻</div><h3>Website Development</h3><p>Custom websites built from scratch with clean, reliable code.</p></article>
+    <article class="card reveal"><div class="ico">🎨</div><h3>UI/UX Design</h3><p>Beautiful, easy-to-use interfaces that keep visitors engaged.</p></article>
+    <article class="card reveal"><div class="ico">⚡</div><h3>Website Speed Optimization</h3><p>Faster loading pages for better search ranking and happier users.</p></article>
+    <article class="card reveal"><div class="ico">📱</div><h3>Responsive Design</h3><p>Sites that look perfect on phones, tablets and desktops.</p></article>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <h2 class="title center reveal">My <span class="grad">Portfolio</span></h2>
+  <div class="grid3">
+    <article class="proj reveal">
+      <div class="mock"><div class="bar"><i></i><i></i><i></i><s>homenest.rw</s></div><div class="pg"><div class="sc" style="--a:#c8963e;background:#faf7f0;color:#14213d">
+<div class="nv"><b>🏠 HomeNest</b><span><em>Buy</em><em>Rent</em><em>Agents</em><em>Contact</em></span><u>List property</u></div>
+<div class="hr"><div><h4>Find your dream home in Kigali</h4><p>Houses, apartments and land from trusted agents.</p><div class="srch"><span>Location</span><span>Type</span><span>Price</span><u>Search</u></div></div><div class="house"></div></div>
+<div class="stats"><div><b>1,200+</b>Listings</div><div><b>350</b>Agents</div><div><b>98%</b>Happy clients</div></div>
+<h5>Featured properties</h5>
+<div class="cards"><div class="cd"><i style="--g:linear-gradient(135deg,#1d3557,#457b9d)"></i><div><b>Kacyiru Villa</b><small>4 beds · 3 baths · 320 m²</small><strong>$320,000</strong></div></div>
+<div class="cd"><i style="--g:linear-gradient(135deg,#c8963e,#f4d58d)"></i><div><b>Nyarutarama Apartment</b><small>3 beds · 2 baths · 140 m²</small><strong>$1,400 / mo</strong></div></div>
+<div class="cd"><i style="--g:linear-gradient(135deg,#2a9d8f,#a8dadc)"></i><div><b>Kimihurura Townhouse</b><small>3 beds · 2 baths · 190 m²</small><strong>$185,000</strong></div></div></div>
+<div class="ft">© HomeNest Rwanda</div></div></div></div>
+      <button class="pbtn" aria-label="Play preview of Real Estate Website">▶</button>
+      <div class="over"><h3>Real Estate Website</h3><p>Property listings, search filters and enquiry forms.</p><a href="#" class="btn glow small" data-note="Add your project link">View Project</a></div>
+    </article>
+    <article class="proj reveal">
+      <div class="mock"><div class="bar"><i></i><i></i><i></i><s>shopkigali.rw</s></div><div class="pg"><div class="sc" style="--a:#e11d6a;background:#fff;color:#222">
+<div class="nv"><b>🛍 ShopKigali</b><span class="sb">Search products…</span><u>Cart (2)</u></div>
+<div class="ban"><div><h4>Mega Sale<br>up to 40% off</h4><div class="bt">Shop now</div></div><div class="disc">-40%</div></div>
+<div class="chips"><span>Shoes</span><span>Phones</span><span>Fashion</span><span>Home</span><span>Beauty</span></div>
+<h5>Trending products</h5>
+<div class="cards c4"><div class="cd"><i style="--g:linear-gradient(135deg,#fde68a,#f59e0b)"></i><div><b>Sneakers</b><small>★★★★★</small><strong>35,000 RWF</strong><em>Add to cart</em></div></div>
+<div class="cd"><i style="--g:linear-gradient(135deg,#bfdbfe,#3b82f6)"></i><div><b>Smartphone</b><small>★★★★☆</small><strong>240,000 RWF</strong><em>Add to cart</em></div></div>
+<div class="cd"><i style="--g:linear-gradient(135deg,#fbcfe8,#ec4899)"></i><div><b>Handbag</b><small>★★★★★</small><strong>48,000 RWF</strong><em>Add to cart</em></div></div>
+<div class="cd"><i style="--g:linear-gradient(135deg,#bbf7d0,#16a34a)"></i><div><b>Headphones</b><small>★★★★☆</small><strong>29,000 RWF</strong><em>Add to cart</em></div></div></div>
+<div class="ft">Free delivery in Kigali · Secure payment</div></div></div></div>
+      <button class="pbtn" aria-label="Play preview of E-Commerce Website">▶</button>
+      <div class="over"><h3>E-Commerce Website</h3><p>Product catalogue, cart and checkout flow.</p><a href="#" class="btn glow small" data-note="Add your project link">View Project</a></div>
+    </article>
+    <article class="proj reveal">
+      <div class="mock"><div class="bar"><i></i><i></i><i></i><s>visitrwanda-tours.com</s></div><div class="pg"><div class="sc" style="--a:#f97316;background:#0b1530;color:#fff">
+<div class="sky"><div class="nv"><b>✈ Explore Rwanda</b><span><em>Tours</em><em>Hotels</em><em>About</em></span><u>Book now</u></div><div class="sun"></div><i class="mt a"></i><i class="mt b"></i>
+<div class="ttl"><h4>Discover the land of a thousand hills</h4><div class="srch"><span>Where to?</span><span>Dates</span><u>Search</u></div></div></div>
+<h5>Popular destinations</h5>
+<div class="cards"><div class="cd dk"><i style="--g:linear-gradient(135deg,#065f46,#34d399)"></i><div><b>Volcanoes National Park</b><small>Gorilla trekking · 3 days</small><strong>from $1,500</strong></div></div>
+<div class="cd dk"><i style="--g:linear-gradient(135deg,#0e7490,#67e8f9)"></i><div><b>Lake Kivu</b><small>Beaches &amp; boats · 2 days</small><strong>from $180</strong></div></div>
+<div class="cd dk"><i style="--g:linear-gradient(135deg,#7c2d12,#fb923c)"></i><div><b>Akagera Safari</b><small>Big five · 2 days</small><strong>from $320</strong></div></div></div>
+<div class="ft">Trusted by 5,000+ travellers</div></div></div></div>
+      <button class="pbtn" aria-label="Play preview of Travel Website">▶</button>
+      <div class="over"><h3>Travel Website</h3><p>Destinations, tour packages and booking forms.</p><a href="#" class="btn glow small" data-note="Add your project link">View Project</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <h2 class="title center reveal">Client <span class="grad">Testimonials</span></h2>
+  <p class="center note">Example testimonials. Replace them with real client reviews.</p>
+  <div class="slider reveal" aria-roledescription="carousel">
+    <div class="track" id="track">
+      <figure class="slide"><div class="av" style="--h:270">AM</div><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Example: AJOU delivered a fast, beautiful website that brought us new customers.”</blockquote><figcaption>Example Client A</figcaption></figure>
+      <figure class="slide"><div class="av" style="--h:310">JK</div><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Example: Professional, on time, and the design looks great on my phone.”</blockquote><figcaption>Example Client B</figcaption></figure>
+      <figure class="slide"><div class="av" style="--h:240">SR</div><div class="stars" aria-label="4 stars">★★★★☆</div><blockquote>“Example: Clear communication and a clean result. I would hire again.”</blockquote><figcaption>Example Client C</figcaption></figure>
+    </div>
+    <div class="ctrl"><button id="prev" aria-label="Previous testimonial">‹</button><span id="dots"></span><button id="next" aria-label="Next testimonial">›</button></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="title center reveal">Get In <span class="grad">Touch</span></h2>
+  <p class="center lead reveal">Have a project in mind? Let’s work together!</p>
+  <div class="split contact">
+    <div class="reveal">
+      <div class="card nums">
+        <p>+254181209092</p><a href="#" class="btn wa wa-link" data-n="0" target="_blank" rel="noopener">WhatsApp +254181209092</a>
+        <p>+250793180456</p><a href="#" class="btn wa wa-link" data-n="1" target="_blank" rel="noopener">WhatsApp +250793180456</a>
+        <p>Facebook: Naty Jay</p>
+        <!-- REPLACE: put your real Facebook profile link in script.js (CONFIG.facebookUrl) -->
+        <a href="#" class="btn fb fb-link" target="_blank" rel="noopener">Facebook: Naty Jay</a>
+      </div>
+    </div>
+    <form class="card form reveal" id="form" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="msg" rows="4" required></textarea></label>
+      <button class="btn glow" type="submit">Send Message</button>
+      <p class="note" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><img src="assets/logo.png" alt="" width="96" height="96" style="display:block;margin:0 auto 10px;border-radius:50%">© <span id="yr"></span> AJOU KIEU · Web Developer · Kigali, Rwanda</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
